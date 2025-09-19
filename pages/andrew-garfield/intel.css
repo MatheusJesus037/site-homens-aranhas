@@ -1,0 +1,28 @@
+/* Garante que o vídeo fique em plano de fundo */
+.s-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1; /* fica atrás do conteúdo */
+}
+
+/* Conteúdo principal acima do vídeo */
+.s-main-content {
+  position: relative;
+  z-index: 2; /* acima do vídeo */
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  color: #fff; /* texto branco */
+}
+
+/* Sinopse com fundo semitransparente para legibilidade */
+.s-description__text p {
+  background: rgba(0, 0, 0, 0.5); /* fundo semitransparente */
+  padding: 15px;
+  border-radius: 8px;
+  line-height: 1.5;
+}
